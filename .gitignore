@@ -1,0 +1,59 @@
+# Environnements & caches
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# Virtualenv / site-packages
+**/site-packages/
+**/.venv/
+**/.idea/
+*.egg-info/
+
+# Données volumineuses (exemples)
+modules/data/
+data/
+modules/models/
+models/
+*.csv
+*.parquet
+
+# Logs / runtime
+logs/
+*.log
+*.pid
+
+# Backups / exports
+backup_old_version/
+backups_control_center/
+openai_local_backup/
+*.bak
+*.old
+
+# Visual Studio / IDE
+.vscode/
+.vscode-server/
+.history/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+config/.env
+*.pem
+*.key
+
+# Misc
+dist/
+build/
+*.egg
+pip-wheel-metadata/
+.env
